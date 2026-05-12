@@ -1,0 +1,9 @@
+[project]
+name = "wlk-whisper-custom"
+version = "0.1.0"
+description = "Extracted WhisperLiveKit whisper customizations"
+requires-python = ">=3.9"
+dependencies = ["numba", "numpy", "torch", "tqdm", "more-itertools", "tiktoken"]
+
+[tool.setuptools.packages.find]
+include = ["wlk_whisper_custom*"]
