@@ -1,9 +1,9 @@
 [project]
-name = "wlk-whisper-custom"
+name = "whisperlivekit-whisper"          # ← 改這裡（distribution name，用連字號）
 version = "0.1.0"
 description = "Extracted WhisperLiveKit whisper customizations"
 requires-python = ">=3.9"
 dependencies = ["numba", "numpy", "torch", "tqdm", "more-itertools", "tiktoken"]
 
 [tool.setuptools.packages.find]
-include = ["wlk_whisper_custom*"]
+include = ["whisperlivekit_whisper*"]    # ← 改這裡（package name，用底線）
